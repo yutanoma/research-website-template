@@ -1,12 +1,6 @@
 import Image from "next/image";
-import {
-  Github,
-  Linkedin,
-  Mail,
-  StickyNote,
-  Twitter,
-  GraduationCap,
-} from "lucide-react";
+import { Mail, StickyNote, GraduationCap } from "lucide-react";
+import { Github, Linkedin, XIcon } from "@/components/brand-icons";
 import { AboutMe } from "@/data/aboutme";
 
 interface ProfileSectionProps {
@@ -109,7 +103,7 @@ export function ProfileSection({ aboutMe }: ProfileSectionProps) {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <Twitter size={14} />@{aboutMe.twitterUsername}
+                <XIcon size={14} />@{aboutMe.twitterUsername}
               </a>
             </>
           )}
