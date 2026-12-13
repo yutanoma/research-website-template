@@ -37,7 +37,7 @@ export const publicationData: Publication[] = [
     selected: false,
     authors: "Shunsuke Hirata, <span class='underline'>Yuta Noma</span>, Koya Narumi, Yoshihiro Kawahara",
     // projectUrl: "https://yutanoma.com/projects/neural-displacement-fields/",
-    // paperUrl: "https://yutanoma.com/projects/neural-displacement-fields/neural-displacement-fields.pdf",
+    paperUrl: "https://dl.acm.org/doi/epdf/10.1145/3828611.3845649",
     // codeUrl: "https://github.com/yutanoma/neural-displacement-fields",
     imageUrl: "/images/proj_make_it_balance.png",
     // isNew: true,
